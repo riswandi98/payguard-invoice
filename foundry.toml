@@ -1,0 +1,13 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.26"
+evm_version = "shanghai"
+
+[rpc_endpoints]
+aevum_testnet = "https://rpc-test.qday.info"
+
+# Aevum testnet (chain 44005) is a Shanghai EVM: Cancun opcodes revert there,
+# so the compiler target is pinned to Shanghai and deployments use legacy
+# (type-0) transactions. See README.md.
